@@ -172,6 +172,8 @@ Max Clock is then the phone's home screen, so the Home button also opens it. To 
 - No services. The clock updates only while it is on the screen.
 - Settings stay on the phone and are not included in Android's cloud backup.
 
+Read the full [privacy policy](PRIVACY.md).
+
 ## Disclaimer
 
 Use this app at your own risk. It comes without any warranty, and its makers are not responsible for:
