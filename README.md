@@ -42,7 +42,7 @@ Max Clock is a full-screen Android clock that shows the time with the largest di
 | Double-tap or hold a choice | Choose it and close the list |
 | Tap outside a list | Close it |
 
-Changes apply and save immediately. Every switch says whether it is active. Settings that have no effect at the moment are gray, and a gray switch says why.
+Changes apply at once and are saved automatically. Every switch says whether it is active. Settings that have no effect at the moment are gray, and a gray switch says why.
 
 ## Features
 
